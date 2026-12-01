@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finitum-core"
+version = "0.1.0"
+description = "Zero-dependency constructive rational dimensional algebra, IEEE-754 stagnation bounds, and SHA-256 proof provenance."
+requires-python = ">=3.13"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finitum_core"]

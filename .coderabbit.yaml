@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: "en-US"
+enable_free_tier: true
+reviews:
+  profile: "chill"
+  high_level_summary: true
+  changed_files_summary: true
+  sequence_diagrams: true
+  collapse_walkthrough: false
+  poem: false
+  enable_prompt_for_ai_agents: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "lean/**/*.lean"
+      instructions: "Reject any sorry, admit, or custom axiom. Prefer constructive witnesses over Classical.choice."
+    - path: "packages/finitum-numerics/**"
+      instructions: "Audit IEEE-754 float32/fp16/int4 rounding, CUDA graph replay state (e.g. reset_stats inside capture), and dimensional scaling."
+    - path: "packages/finitum-platform/**"
+      instructions: "Audit PostgreSQL FORCE RLS tenant isolation, RFC 9457 error envelopes, constant-time webhook/auth checks, and zero untrusted surrogate escapes."
+    - path: "apps/studio/**"
+      instructions: "Verify WebGPU (.wgsl) buffer alignment, workgroup bounds, bilingual EN/DE parity, and proof-linked numerical claims."

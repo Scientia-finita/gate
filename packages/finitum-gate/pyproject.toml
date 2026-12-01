@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finitum-gate"
+version = "0.1.0"
+description = "Zero-dependency exact finite-sample trinomial statistical power, Tango non-inferiority intervals, and thermodynamic invariant fallback gates."
+requires-python = ">=3.13"
+license = { text = "MIT" }
+dependencies = ["finitum-core"]
+
+[tool.uv.sources]
+finitum-core = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finitum_gate"]

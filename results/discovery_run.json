@@ -1,0 +1,122 @@
+{
+  "payload": {
+    "fleet_scheduling": {
+      "blind_fifo": {
+        "completed_tasks": 60,
+        "makespan_s": 146.5707,
+        "mean_wait_s": 60.2281,
+        "total_cost_usd": 0.16806
+      },
+      "calibrated_greedy": {
+        "completed_tasks": 60,
+        "makespan_s": 138.9959,
+        "mean_wait_s": 49.2153,
+        "total_cost_usd": 0.159266
+      },
+      "gamma": 0.6
+    },
+    "gate_verdicts": {
+      "discovered_dimensionless_pi_law": {
+        "achieved_power": 0.800221,
+        "gained": 14,
+        "invariant_failures": 0,
+        "lost": 0,
+        "name": "discovered_dimensionless_pi_law",
+        "tango_ci": [
+          -0.031674,
+          -0.011364
+        ],
+        "total": 736,
+        "verdict": "ship"
+      },
+      "quantized_physics_violating_int8": {
+        "achieved_power": 0.800221,
+        "gained": 14,
+        "invariant_failures": 552,
+        "lost": 0,
+        "name": "quantized_physics_violating_int8",
+        "tango_ci": [
+          -0.031674,
+          -0.011364
+        ],
+        "total": 736,
+        "verdict": "hold"
+      },
+      "raw_dimensional_formula": {
+        "achieved_power": 0.800221,
+        "gained": 0,
+        "invariant_failures": 0,
+        "lost": 722,
+        "name": "raw_dimensional_formula",
+        "tango_ci": [
+          0.968326,
+          0.988636
+        ],
+        "total": 736,
+        "verdict": "hold"
+      },
+      "underpowered_30_sample_check": {
+        "achieved_power": null,
+        "gained": 0,
+        "invariant_failures": 0,
+        "lost": 0,
+        "name": "underpowered_30_sample_check",
+        "tango_ci": [
+          -0.113513,
+          0.113513
+        ],
+        "total": 30,
+        "verdict": "cannot_tell"
+      }
+    },
+    "pi_group_monomials": [
+      "(alpha * t_cool) / (s^2)",
+      "(s * h) / (k)",
+      "(dT_0) / (dT_eject)"
+    ],
+    "power_sizing": {
+      "max_allowed_loss": 0.03,
+      "pilot_differ_rate": 0.08,
+      "required_holdout_samples": 736,
+      "target_power": 0.8
+    },
+    "runtime_certified_guard": {
+      "exact_solver_fallbacks": 48,
+      "untrusted_outputs_returned": 0
+    },
+    "symbolic_discovery": {
+      "deduplicated_skips": 79,
+      "discovered_pi_ast_sha256": "3fad0fd6e72ff67e9f4624febfe2c95af7640c321b0328856c64b79b55b069a4",
+      "discovered_pi_bit_cost": 88,
+      "discovered_pi_formula": "((((1 / Bi) + 0.46) * log((0.5 + theta_0))) * 0.934033)",
+      "evaluations_used": 220,
+      "in_dist_pi_rel_rmse": 0.013153,
+      "in_dist_raw_rel_rmse": 0.401999,
+      "ood_4x_pi_rel_rmse": 0.01455,
+      "ood_4x_raw_rel_rmse": 0.701308
+    }
+  },
+  "provenance": {
+    "generator": "finitum_discover.campaign",
+    "hardware_tier": "calibrated-sim-cpu",
+    "lean_certificates": [
+      {
+        "module": "Finitum.Buckingham",
+        "theorem": "pi_basis_dimensionless",
+        "uses_classical_choice": false
+      },
+      {
+        "module": "Finitum.Gate",
+        "theorem": "certified_fallback_zero_untrusted",
+        "uses_classical_choice": false
+      },
+      {
+        "module": "Finitum.Statistics",
+        "theorem": "rule_of_three_zero_loss_bound",
+        "uses_classical_choice": false
+      }
+    ],
+    "payload_sha256": "b98704a2be5e731d698ed37a254dde8d819d4727b2d6e173a179af24a1ba61eb",
+    "schema_version": "1.0.0"
+  }
+}

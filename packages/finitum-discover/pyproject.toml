@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finitum-discover"
+version = "0.1.0"
+description = "Evolutionary finitary law search, calibrated heterogeneous GPU task scheduling, and certified promotion pipelines."
+requires-python = ">=3.13"
+license = { text = "MIT" }
+dependencies = [
+    "finitum-core",
+    "finitum-gate",
+    "numpy>=2.2",
+]
+
+[tool.uv.sources]
+finitum-core = { workspace = true }
+finitum-gate = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finitum_discover"]

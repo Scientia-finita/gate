@@ -1,0 +1,114 @@
+[project]
+name = "scientia-finita-gate"
+version = "0.1.0"
+description = "Finite-sample statistical power, Tango non-inferiority gates, evolutionary law discovery, Second-Law runtime guards, multi-tenant RLS, stateless MCP v2, and GitHub App."
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [
+    { name = "Zuhal Karadavut", email = "94466074+zuhalsicim@users.noreply.github.com" },
+]
+dependencies = [
+    "finitum-core",
+    "finitum-gate",
+    "finitum-discover",
+    "finitum-platform",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "pytest-cov>=7.0",
+    "hypothesis>=6.130",
+    "ruff>=0.15",
+    "mypy>=1.15",
+    "vulture>=2.14",
+    "import-linter>=2.3",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/finitum-core",
+    "packages/finitum-gate",
+    "packages/finitum-discover",
+    "packages/finitum-platform",
+]
+
+[tool.uv.sources]
+finitum-core = { workspace = true }
+finitum-gate = { workspace = true }
+finitum-discover = { workspace = true }
+finitum-platform = { workspace = true }
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = [
+    "packages/finitum-core/src",
+    "packages/finitum-gate/src",
+    "packages/finitum-discover/src",
+    "packages/finitum-platform/src",
+    "tests",
+]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W", "I", "B", "UP", "SIM", "C4", "RET",
+    "ARG", "ERA", "PL", "RUF", "C90", "PTH", "DTZ", "PT",
+]
+ignore = ["PLR0913", "PLR0917", "PLR2004"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+warn_unreachable = true
+explicit_package_bases = true
+mypy_path = [
+    "packages/finitum-core/src",
+    "packages/finitum-gate/src",
+    "packages/finitum-discover/src",
+    "packages/finitum-platform/src",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.vulture]
+min_confidence = 80
+paths = [
+    "packages/finitum-core/src",
+    "packages/finitum-gate/src",
+    "packages/finitum-discover/src",
+    "packages/finitum-platform/src",
+]
+
+[tool.importlinter]
+root_packages = [
+    "finitum_core",
+    "finitum_gate",
+    "finitum_discover",
+    "finitum_platform",
+]
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "Strict four-layer epistemic hierarchy"
+type = "layers"
+layers = [
+    "finitum_platform",
+    "finitum_discover",
+    "finitum_gate",
+    "finitum_core",
+]
+
+[[tool.importlinter.contracts]]
+name = "Core and statistical gate remain zero-framework stdlib"
+type = "forbidden"
+source_modules = ["finitum_core", "finitum_gate"]
+forbidden_modules = [
+    "fastapi", "pydantic", "sqlalchemy", "temporalio", "numpy", "httpx",
+]

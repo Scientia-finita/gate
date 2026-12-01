@@ -1,0 +1,49 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: finitum-gate
+  annotations:
+    run.googleapis.com/ingress: all
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/minScale: "0"
+        autoscaling.knative.dev/maxScale: "5"
+        run.googleapis.com/cpu-throttling: "true"
+        run.googleapis.com/startup-cpu-boost: "true"
+    spec:
+      containerConcurrency: 80
+      timeoutSeconds: 30
+      containers:
+        - image: REGION-docker.pkg.dev/PROJECT_ID/finitum/finitum-gate:latest
+          ports:
+            - name: http1
+              containerPort: 8080
+          resources:
+            limits:
+              cpu: "1"
+              memory: 512Mi
+          env:
+            - name: FINITUM_GH_APP_ID
+              value: "REPLACE_WITH_APP_ID"
+            - name: FINITUM_GH_APP_SLUG
+              value: "finitum-gate"
+            - name: FINITUM_GH_CHECK_NAME
+              value: "Finitum Epistemic Gate"
+            - name: FINITUM_GH_PRIVATE_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: finitum-gh-private-key
+                  key: latest
+            - name: FINITUM_GH_WEBHOOK_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: finitum-gh-webhook-secret
+                  key: latest
+          startupProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            periodSeconds: 5
+            failureThreshold: 6

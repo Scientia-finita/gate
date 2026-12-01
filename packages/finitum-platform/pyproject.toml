@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finitum-platform"
+version = "0.1.0"
+description = "Production multi-tenant FastAPI + PostgreSQL RLS + Durable Runner + Stateless MCP v2 + Structure-Aware RAG & PII Guard + GitHub App."
+requires-python = ">=3.13"
+license = { text = "MIT" }
+dependencies = [
+    "finitum-core",
+    "finitum-gate",
+    "finitum-discover",
+    "fastapi>=0.115",
+    "pydantic>=2.10",
+    "httpx>=0.28",
+    "uvicorn>=0.32",
+]
+
+[project.optional-dependencies]
+rls = [
+    "sqlalchemy[asyncio]>=2.0.36,<2.1",
+    "asyncpg>=0.30",
+    "pyjwt[crypto]>=2.10",
+]
+durable = ["temporalio>=1.20"]
+mcp = ["mcp>=1.20"]
+
+[tool.uv.sources]
+finitum-core = { workspace = true }
+finitum-gate = { workspace = true }
+finitum-discover = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finitum_platform"]
