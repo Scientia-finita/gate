@@ -1,0 +1,29 @@
+{
+  "title": "Scientia Finita - Gate: Multi-Tenant Dimensional, Conservation, and Exact Paired-Power Verification Gate",
+  "description": "FastAPI, MCP, and CLI epistemic verification gate combining exact Q^7 Buckingham Pi dimensional analysis, PDE conservation checks, exact Clopper-Pearson binomial sign tests with paired Tango score intervals (ship / hold / cannot_tell), Ed25519 JWKS rotation, and PostgreSQL Row-Level Security (0/256 cross-tenant leaks across adversarial red-team probes).",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "creators": [
+    {
+      "name": "Karadavut, Zuhal",
+      "orcid": "0009-0008-0228-3282"
+    }
+  ],
+  "keywords": [
+    "LLM evaluation",
+    "statistical power",
+    "Buckingham Pi",
+    "Model Context Protocol",
+    "PostgreSQL RLS",
+    "FastAPI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://scientia-finita.github.io",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this verification gate, please cite it using the metadata below."
+title: "Scientia Finita - Gate: Multi-Tenant Dimensional, Conservation, and Exact Paired-Power Verification Gate"
+type: software
+authors:
+  - family-names: "Karadavut"
+    given-names: "Zuhal"
+    orcid: "https://orcid.org/0009-0008-0228-3282"
+    website: "https://zuhalsicimkaradavut.com"
+repository-code: "https://github.com/Scientia-finita/gate"
+url: "https://scientia-finita.github.io"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - llm-evaluation
+  - statistical-power
+  - dimensional-analysis
+  - mcp
+  - postgresql-rls
+  - multi-tenant
