@@ -20,7 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 rls = [
-    "sqlalchemy[asyncio]>=2.0.36,<2.1",
+    "sqlalchemy[asyncio]>=2.0.36,<2.2",
     "asyncpg>=0.30",
     "pyjwt[crypto]>=2.10",
 ]
