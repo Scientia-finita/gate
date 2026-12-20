@@ -17,9 +17,9 @@ short_description: Truth gate, stateless MCP v2, RLS & GitHub App
 
 ### The Question
 
-Suppose you compress a model to make it twice as fast, ask it 5 (or 200) test questions, and see almost no mistakes. Did it stay just as smart—or did you simply flip a coin in the dark too few times to see what broke?
+Suppose you compress a model to make it twice as fast, ask it 5 (or 200) test questions, and see almost no mistakes. Did it stay just as smart, or did you simply flip a coin in the dark too few times to see what broke?
 
-And what if a fast neural surrogate passes every average-error threshold on your test set, yet quietly predicts that heating a mould makes the metal freeze *faster*—violating the Second Law of Thermodynamics?
+And what if a fast neural surrogate passes every average-error threshold on your test set, yet quietly predicts that heating a mould makes the metal freeze *faster*, violating the Second Law of Thermodynamics?
 
 `Scientia-finita/gate` is the epistemic truth gate and production service of **Scientia Finita**. It refuses to guess when evidence is underpowered and refuses to let an unverified surrogate answer escape to a user or AI agent:
 

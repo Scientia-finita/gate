@@ -381,7 +381,7 @@ def _render_markdown_summary(
         ("Second-Law", "monotonicity", "surrogate", "float32"),
     )
     lines = [
-        f"### FINITUM Constructive Epistemic Gate — `{status_badge}`",
+        f"### FINITUM Constructive Epistemic Gate: `{status_badge}`",
         "",
         "| Epistemic Pillar | Inspected | Status |",
         "| :--- | :---: | :--- |",
@@ -393,7 +393,7 @@ def _render_markdown_summary(
     if failures:
         lines.extend(["", "#### Actionable Violations"])
         for item in failures[:10]:
-            lines.append(f"- **`{item.path}:{item.line}`** — *{item.title}*: {item.message}")
+            lines.append(f"- **`{item.path}:{item.line}`**: *{item.title}*: {item.message}")
     return "\n".join(lines)
 
 

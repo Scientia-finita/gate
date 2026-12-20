@@ -1,4 +1,4 @@
-""":mod:`finitum_discover` — AlphaEvolve-style finitary symbolic & dimensionless law search,
+""":mod:`finitum_discover`: AlphaEvolve-style finitary symbolic & dimensionless law search,
 trace-calibrated heterogeneous GPU scheduling, and certified epistemic promotion loops.
 """
 

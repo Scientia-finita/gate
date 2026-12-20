@@ -1,4 +1,4 @@
-""":mod:`finitum_core` — Zero-dependency constructive rational dimensional algebra,
+""":mod:`finitum_core`: Zero-dependency constructive rational dimensional algebra,
 exact IEEE-754 stagnation/erasure bounds, and SHA-256 proof provenance.
 """
 
