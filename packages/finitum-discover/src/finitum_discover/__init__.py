@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """:mod:`finitum_discover`: AlphaEvolve-style finitary symbolic & dimensionless law search,
 trace-calibrated heterogeneous GPU scheduling, and certified epistemic promotion loops.
 """

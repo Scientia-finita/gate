@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Async GitHub REST API client for PR file inspection and Check Run publishing."""
 
 from __future__ import annotations

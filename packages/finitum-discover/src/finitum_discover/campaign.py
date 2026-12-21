@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """End-to-end epistemic discovery, fleet scheduling, and certified promotion campaign.
 
 Integrates the three constructive pillars of ``finitum`` into a reproducible benchmark:

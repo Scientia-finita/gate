@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Deterministic canonical JSON serialization and SHA-256 proof provenance."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Standalone FastAPI application entrypoint for Cloud Run and local setup."""
 
 from __future__ import annotations

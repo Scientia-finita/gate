@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Unit and Hypothesis property tests for :mod:`finitum_gate`."""
 
 from __future__ import annotations

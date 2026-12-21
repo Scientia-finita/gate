@@ -12,13 +12,14 @@ authors:
     website: "https://github.com/nubabanu"
 repository-code: "https://github.com/Scientia-finita/gate"
 url: "https://scientia-finita.github.io"
-license: "MIT"
-version: "1.0.0"
-date-released: "2026-12-01"
+doi: "10.5281/zenodo.24733979"
+license: "Apache-2.0"
+version: "1.2.0"
+date-released: "2026-12-21"
 keywords:
-  - llm-evaluation
+  - scientific-machine-learning
   - statistical-power
   - dimensional-analysis
-  - mcp
+  - surrogate-verification
   - postgresql-rls
-  - multi-tenant
+  - mcp

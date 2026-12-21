@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Runtime domain-box guards, Second-Law physical invariants, and zero-untrusted fallback.
 
 Every approximate surrogate or symbolically discovered law in ``finitum`` is valid only on

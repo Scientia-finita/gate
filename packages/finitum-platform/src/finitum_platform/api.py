@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Unified multi-tenant FastAPI platform service with RFC 9457 Problem Details,
 tenant-isolated experiments, stateless MCP v2, and ``@finitum-gate[bot]`` webhooks.
 """

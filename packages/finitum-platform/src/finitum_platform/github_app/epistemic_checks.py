@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Constructive epistemic gate checks for Pull Requests and Check Suites.
 
 Evaluates four orthogonal pillars of FINITUM across modified PR files:

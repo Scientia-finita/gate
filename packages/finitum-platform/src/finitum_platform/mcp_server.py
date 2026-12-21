@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Stateless MCP v2 JSON-RPC 2.0 scientific tool server backed by ``finitum_core``
 and ``finitum_gate.CertifiedPredictor`` with zero untrusted surrogate outputs.
 """

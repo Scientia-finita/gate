@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """1-click GitHub App Manifest registration flow for ``@finitum-gate[bot]``.
 
 Implements GitHub's official App Manifest flow:

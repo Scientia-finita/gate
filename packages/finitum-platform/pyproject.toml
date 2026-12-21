@@ -7,7 +7,7 @@ name = "finitum-platform"
 version = "0.1.0"
 description = "Production multi-tenant FastAPI + PostgreSQL RLS + Durable Runner + Stateless MCP v2 + Structure-Aware RAG & PII Guard + GitHub App."
 requires-python = ">=3.13"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 dependencies = [
     "finitum-core",
     "finitum-gate",

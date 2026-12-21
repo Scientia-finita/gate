@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """:mod:`finitum_platform`: Multi-tenant FastAPI + PostgreSQL 17 RLS + Durable
 Budgeted Workflows + Stateless MCP v2 + Structure-Aware Scientific RAG & PII Guard.
 """

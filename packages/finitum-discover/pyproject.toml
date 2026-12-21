@@ -7,7 +7,7 @@ name = "finitum-discover"
 version = "0.1.0"
 description = "Evolutionary finitary law search, calibrated heterogeneous GPU task scheduling, and certified promotion pipelines."
 requires-python = ">=3.13"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 dependencies = [
     "finitum-core",
     "finitum-gate",

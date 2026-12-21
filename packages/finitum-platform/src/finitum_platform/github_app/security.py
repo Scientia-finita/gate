@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Webhook HMAC-SHA256 verification, RFC 8017 RS256 App JWTs, and installation tokens."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Structure-aware scientific Markdown table chunking and multilingual PII masking
 with exact ISO-13616 IBAN mod-97 verification and roundtrip placeholder survival audit.
 """

@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Finite-sample statistical power, Tango non-inferiority gates, evolutionary law discovery, Second-Law runtime guards, multi-tenant RLS, stateless MCP v2, and GitHub App."
 readme = "README.md"
 requires-python = ">=3.13"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 authors = [
     { name = "Zuhal Karadavut", email = "94466074+zuhalsicim@users.noreply.github.com" },
 ]
@@ -48,6 +48,7 @@ src = [
     "packages/finitum-gate/src",
     "packages/finitum-discover/src",
     "packages/finitum-platform/src",
+    "scripts",
     "tests",
 ]
 
@@ -71,6 +72,7 @@ mypy_path = [
     "packages/finitum-gate/src",
     "packages/finitum-discover/src",
     "packages/finitum-platform/src",
+    "scripts",
 ]
 
 [tool.pytest.ini_options]
@@ -84,6 +86,7 @@ paths = [
     "packages/finitum-gate/src",
     "packages/finitum-discover/src",
     "packages/finitum-platform/src",
+    "scripts",
 ]
 
 [tool.importlinter]

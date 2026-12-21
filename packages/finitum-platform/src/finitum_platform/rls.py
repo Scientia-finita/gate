@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Multi-tenant PostgreSQL 17 ``FORCE ROW LEVEL SECURITY`` DDL, runtime SQLite RLS
 enforcement, and IPv6-safe token-bucket rate limiting.
 """

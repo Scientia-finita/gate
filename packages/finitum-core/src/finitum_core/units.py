@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Constructive SI dimensional algebra and exact rational Buckingham Pi solver.
 
 Unlike continuum libraries that approximate nullspaces via floating-point SVD,

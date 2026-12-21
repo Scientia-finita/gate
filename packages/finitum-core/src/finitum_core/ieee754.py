@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Exact dyadic finite-precision bounds and Landauer bit-erasure accounting.
 
 Synthetic continuum calculus assumes addition B + delta preserves all information

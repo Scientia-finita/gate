@@ -41,9 +41,13 @@ jobs:
           version: ${{ env.UV_VERSION }}
           python-version: ${{ env.PYTHON_VERSION }}
       - run: uv sync --frozen
+      - name: Verify Apache-2.0 LICENSE, NOTICE, and SPDX headers
+        run: uv run python scripts/check_spdx.py
+      - name: Audit GitHub Actions workflows with zizmor
+        run: uv tool run --from zizmor==1.33.1 zizmor --offline .github/workflows
       - run: uv run ruff check
       - run: uv run ruff format --check
-      - run: uv run mypy packages tests
+      - run: uv run mypy packages scripts tests
       - run: uv run vulture
       - run: uv run lint-imports
       - run: uv run pytest

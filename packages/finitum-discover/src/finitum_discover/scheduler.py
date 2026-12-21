@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Trace-calibrated heterogeneous GPU fleet simulator and analytical queueing baselines.
 
 Real multi-GPU discovery workloads violate naive peak-TFLOPS roofline scaling due to host

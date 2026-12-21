@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Tango (1998) paired score intervals, Wilson intervals, and three-way epistemic gating.
 
 A candidate scientific surrogate or compressed model must never be promoted solely because

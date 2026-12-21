@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Exact finite-sample paired sign-test p-values, trinomial power, and sample-size bounds.
 
 When evaluating a compressed, quantized, or symbolic candidate model against a reference

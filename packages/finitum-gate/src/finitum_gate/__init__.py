@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """:mod:`finitum_gate`: Zero-dependency exact finite-sample trinomial statistical power,
 Tango (1998) paired score non-inferiority intervals, and runtime Second-Law fallback guards.
 """

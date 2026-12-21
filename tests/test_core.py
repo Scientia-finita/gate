@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Unit and property tests for :mod:`finitum_core`."""
 
 from __future__ import annotations

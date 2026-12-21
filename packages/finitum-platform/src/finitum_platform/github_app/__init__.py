@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """:mod:`finitum_platform.github_app`: ``@finitum-gate[bot]`` GitHub App integration."""
 
 from __future__ import annotations

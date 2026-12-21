@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """FastAPI router for ``@finitum-gate[bot]`` webhooks and RFC 9457 error responses."""
 
 from __future__ import annotations
